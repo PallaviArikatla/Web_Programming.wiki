@@ -1,4 +1,5 @@
-## OBJECTIVE: Primary moto of this ICP is to various HTML tags, how to write the CSS file, how to link the CSS file with the HTML file.
+## OBJECTIVE:
+Primary moto of this ICP is to various HTML tags, how to write the CSS file, how to link the CSS file with the HTML file.
 
 ## IMPLEMENTATION:
 

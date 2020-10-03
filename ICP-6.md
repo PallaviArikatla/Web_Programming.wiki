@@ -14,4 +14,12 @@ Create an application in Angular which displays nearby restaurants.
 
 **Output:**
 
+* Home page:
+
+* Search page:
+
+* Navigation page:
+
+
+
 

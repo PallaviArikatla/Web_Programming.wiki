@@ -29,9 +29,17 @@ Create an application in Angular which displays nearby restaurants.
 
 * Home page:
 
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP6/Documentation/1.PNG)
+
 * Search page:
 
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP6/Documentation/2.PNG)
+
 * Navigation page:
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP6/Documentation/3.PNG)
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP6/Documentation/4..PNG)
 
 
 

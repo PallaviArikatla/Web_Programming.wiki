@@ -9,4 +9,11 @@
 
 **CODE:**
 
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2010/Documentation/1.jpeg)
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2010/Documentation/2.jpeg)
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2010/Documentation/3.jpeg)
+
 **OUTPUT:**
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2010/Documentation/4.jpeg)
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2010/Documentation/5.jpeg)

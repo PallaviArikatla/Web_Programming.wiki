@@ -14,7 +14,10 @@ Add the following functionality to the app:
 
 ## Output screens:
 
+* SQLite:
+
 * Home screen:
+
 
 ![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2012/Documentation/1%20home.PNG)
 
@@ -29,3 +32,29 @@ Add the following functionality to the app:
 * Entered and saved data:
 
 ![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2012/Documentation/4%20saved%20data.PNG)
+
+* Firebase:
+
+* Home page:
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2012/Documentation/5%20fire%20base%20home%20page.PNG)
+
+* Sign up page:
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2012/Documentation/6%20signup%20page.PNG)
+
+* Enter details:
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2012/Documentation/7%20details.PNG)
+
+* Firebase authentication:
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2012/Documentation/10%20authentication.PNG)
+
+* Sign in page
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2012/Documentation/8%20sign%20in%20page.PNG)
+
+* After signing in:
+
+![](https://github.com/PallaviArikatla/Web_Programming/blob/master/ICP%2012/Documentation/9%20signed%20in%20page.PNG)
